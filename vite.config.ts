@@ -35,5 +35,5 @@ function sourceProxy():Plugin{
     });
   }};
 }
+export default defineConfig({base:'./',plugins:[react(),sourceProxy()]});
 
-export default defineConfig({plugins:[react(),sourceProxy()]});
